@@ -1,5 +1,8 @@
 # Machine Learning Specialization by Andrew Ng - Programming Assignments
 
+> [!NOTE]
+> **This project is archived.** It got a final update in December 2026 and is no longer maintained. The code stays here, read-only, for reference.
+
 This repository contains the code for all programming assignments from the Machine Learning Specialization by Andrew Ng available on Coursera. Each notebook corresponds to specific assignments from different courses and weeks within the specialization.
 
 ## Contents
